@@ -1,0 +1,142 @@
+/* Invoice Form Styles */
+.invoice-form {
+  min-height: 100vh;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0;
+  background: #f9fafb;
+  display: flex;
+  flex-direction: column;
+}
+.form-section {
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #eee;
+}
+.form-section h3 {
+  color: #333;
+  margin-bottom: 15px;
+}
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 15px;
+}
+.form-row {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.form-group {
+  flex: 1;
+  min-width: 200px;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #555;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.form-group textarea {
+  resize: vertical;
+}
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+.items-table th,
+.items-table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+.items-table th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+.items-table input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.amount-field {
+  background-color: #f8f9fa;
+}
+.totals-section {
+  margin: 20px 0;
+  padding: 15px;
+  background-color: #f8f9fa;
+  border-radius: 4px;
+}
+.total-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+.grand-total {
+  font-size: 1.2em;
+  font-weight: bold;
+  border-top: 2px solid #ddd;
+  padding-top: 10px;
+}
+.action-buttons {
+  margin-top: 20px;
+  text-align: center;
+}
+.company-logo-upload {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.company-logo-upload label {
+  font-weight: 500;
+  color: #555;
+}
+.company-logo-upload input[type="file"] {
+  padding: 4px;
+}
+.company-logo-preview {
+  max-width: 60px;
+  max-height: 60px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+  object-fit: contain;
+}
+.side-by-side-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+.form-field-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  min-width: 220px;
+}
+.form-field-row label {
+  min-width: 90px;
+  font-weight: 500;
+  color: #555;
+  text-align: right;
+}
+.form-field-row input {
+  width: 180px;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 15px;
+}

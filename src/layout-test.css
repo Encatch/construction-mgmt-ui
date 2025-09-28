@@ -1,0 +1,27 @@
+/* Main layout should stretch to full viewport height minus header */
+.main-layout {
+  display: flex;
+  min-height: 80vh;
+  max-width: 1200px;
+  margin: 0;
+  background: #fff;
+  border-radius: 0px;
+  box-shadow: 0 2px 12px rgba(40,44,52,0.08);
+  height: calc(100vh - 48px);
+}
+
+/* Sidebar should stretch to full height of main-layout */
+.sidebar {
+  background: #232946;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-top: 0px;
+  transition: width 0.2s;
+  min-width: 60px;
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  height: 100%;
+}

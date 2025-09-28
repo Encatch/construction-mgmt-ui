@@ -1,6 +1,11 @@
+import './InvoicePreview.css';
 import React from 'react';
+import '../../ScreenHeader.css';
 
 const InvoicePreview = ({ invoiceData }) => {
+  const today = new Date().toLocaleDateString('en-US', {
+    year: 'numeric', month: 'long', day: 'numeric'
+  });
   const calculateSubtotal = () => {
     return invoiceData.items.reduce((total, item) => total + item.amount, 0);
   };
@@ -19,12 +24,28 @@ const InvoicePreview = ({ invoiceData }) => {
     return new Date(dateString).toLocaleDateString(undefined, options);
   };
 
+  const handlePrint = () => {
+    window.print();
+  };
+
   return (
     <div className="invoice-preview">
-      <h2>Invoice Preview</h2>
+      <div className="screen-header">
+          <div className="header-left">
+            <div className="screen-title">Invoice Preview</div>
+            <div className="screen-date">{today}</div>
+          </div>
+          <div className="header-actions">
+            <button className="primary">New Invoice</button>
+            <button className="print" onClick={handlePrint} style={{ marginLeft: '12px' }}>Print Invoice</button>
+          </div>
+      </div>
       <div className="invoice">
         <div className="invoice-header">
           <div className="company-info">
+            {invoiceData.logo && (
+              <img src={invoiceData.logo} alt="Company Logo" className="company-logo-preview" />
+            )}
             <h2>{invoiceData.from.name || 'Your Company Name'}</h2>
             <p>{invoiceData.from.address}</p>
             <p>{invoiceData.from.city}, {invoiceData.from.state} {invoiceData.from.zip}</p>
